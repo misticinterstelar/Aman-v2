@@ -1,0 +1,19 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # 1. Servir directement les ressources statiques depuis public/ sous Apache XAMPP (htdocs/aman-v2)
+    RewriteRule ^(assets|build|icons|svg-icons|uploads)/(.*)$ public/$1/$2 [L]
+    RewriteRule ^(manifest\.webmanifest|sw\.js|favicon\.ico|apple-touch-icon\.png)$ public/$1 [L]
+
+    # 2. Déléguer toutes les URLs propres vers storage/router.php (tout en permettant l'accès direct aux fichiers .php)
+    RewriteCond %{REQUEST_URI} !\.php$ [NC]
+    RewriteCond %{REQUEST_URI} !/$
+    RewriteRule ^ storage/router.php [QSA,L]
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ storage/router.php [QSA,L]
+</IfModule>

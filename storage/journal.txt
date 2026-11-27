@@ -1,0 +1,21 @@
+[16/11/2026 21:29:25] Initialisation du journal AMAN Maroc V2.
+[16/11/2026 23:08:30] Initialisation complète de la plateforme AMAN Maroc V2 (PHP/MySQL natif)
+[16/11/2026 23:26:47] Initialisation complète de la plateforme AMAN Maroc V2 (PHP/MySQL natif)
+[18/11/2026 12:48:26] Connexion rapide de admin@aman.ma (admin)
+[18/11/2026 16:11:44] Export CSV téléchargé (62 lignes)
+[26/11/2026 21:43:40] Export CSV téléchargé (62 lignes)
+[26/11/2026 21:44:23] Nouveau signalement citoyen créé : AM-26-00063 (Nid-de-poule vérification automatique)
+[26/11/2026 21:44:28] Modération manuelle de AM-26-00063 -> verified
+[26/11/2026 21:52:36] Déconnexion de Admin AMAN
+[26/11/2026 22:03:36] Inscription d'un nouveau citoyen : imad.compte@aman.ma
+[26/11/2026 22:29:43] Connexion réussie : citoyen@aman.ma (citizen)
+[26/11/2026 22:55:44] Nouveau signalement citoyen créé : AM-26-00064 (Nid-de-poule dangereux au milieu de l'avenue Mohammed V)
+[26/11/2026 22:56:17] Déconnexion de Imad El Amrani
+[26/11/2026 22:56:57] Connexion réussie : admin@aman.ma (admin)
+[26/11/2026 22:57:27] Connexion réussie : admin@aman.ma (admin)
+[26/11/2026 22:57:51] Validation auto IA : AM-26-00064 -> verified (89%)
+[26/11/2026 23:11:24] Validation auto IA : AM-26-00064 -> rejected (16%) — Image non authentique détectée (capture d'écran, graphique/schéma numérique ou document hors-sujet) : aucune scène d'incident routier/urbain reconnue.
+[26/11/2026 23:11:45] Déconnexion de Admin AMAN
+[26/11/2026 23:12:18] Déconnexion de Admin AMAN
+[26/11/2026 23:33:24] Connexion réussie : admin@aman.ma (admin)
+[27/11/2026 19:11:31] Initialisation complète de la plateforme AMAN Maroc V2

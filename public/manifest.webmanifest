@@ -1,0 +1,62 @@
+{
+    "name": "AMAN Maroc — Signalement citoyen et sécurité",
+    "short_name": "AMAN Maroc",
+    "description": "Plateforme citoyenne de signalement, d'alertes en temps réel et de gestion des incidents au Maroc.",
+    "lang": "fr",
+    "dir": "ltr",
+    "start_url": "/app",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#06141D",
+    "theme_color": "#06141D",
+    "icons": [
+        {
+            "src": "/icons/aman-192.png?v=6",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/aman-192.png?v=6",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "/icons/aman-512.png?v=6",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/aman-512.png?v=6",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "/icons/aman-icon.svg?v=6",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Signaler un incident",
+            "short_name": "Signaler",
+            "url": "/app/report/create"
+        },
+        {
+            "name": "Carte interactive",
+            "short_name": "Carte",
+            "url": "/app/map"
+        },
+        {
+            "name": "SOS Urgence",
+            "short_name": "SOS",
+            "url": "/app/sos"
+        }
+    ]
+}
