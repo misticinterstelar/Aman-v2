@@ -19,3 +19,6 @@
 [26/11/2026 23:12:18] Déconnexion de Admin AMAN
 [26/11/2026 23:33:24] Connexion réussie : admin@aman.ma (admin)
 [27/11/2026 19:11:31] Initialisation complète de la plateforme AMAN Maroc V2
+[27/11/2026 20:39:06] Inscription d'un nouveau citoyen : rimy.25moutai@gmail.com
+[27/11/2026 20:47:16] Déconnexion de Rim Moutai
+[27/11/2026 20:50:13] Connexion réussie : admin@aman.ma (admin)
